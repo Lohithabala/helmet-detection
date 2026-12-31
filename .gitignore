@@ -1,0 +1,6 @@
+raw/
+data/
+runs/
+__pycache__/
+*.pt
+!best.pt
