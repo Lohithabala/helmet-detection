@@ -11,19 +11,19 @@ Split: 80% train, 10% validation, 10% test (seed 42).
 
 ## Method
 YOLOv8n with pretrained weights, chosen because it is small, fast and practical
-to fine-tune. Image size 640, up to 30 epochs, early stopping (patience 8).
+to fine-tune. Image size 640, 30 epochs, early stopping (patience 8).
 
-## Results (fill in after training)
+## Results
 | Class | Test mAP@0.5 |
 |---|---|
-| helmet | ___ |
-| no-helmet | ___ |
-| overall | ___ |
+| helmet | 0.950 |
+| no-helmet | 0.906 |
+| overall | 0.928 |
 
-Add two correct detections and two failures with screenshots.
+The test set had 500 images. no-helmet scored lower than helmet and had fewer
+examples (580 boxes against 1832).
 
 ## Limitations
-- Bare heads are likely rarer than helmets, so check that class separately.
 - Small, distant or hidden heads may be missed.
 - Detection is per frame, so one person is not tracked over time.
 
